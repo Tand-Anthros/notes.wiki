@@ -1,0 +1,2 @@
+- [об работе с deep-chain](https://gist.github.com/TimaxLacs/fe2abf0a352182bc88e12784beddef17)
+- [список валидаторов](https://gist.github.com/suenot/0db7b8287b079f04aec9a4f15480cc5a)
