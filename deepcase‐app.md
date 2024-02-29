@@ -1,3 +1,4 @@
 - [об визуале связей](https://js.cytoscape.org/)
 - [mathjs дока](https://mathjs.org/docs/expressions/algebra.html)
 - [mathjs пакет в deep](https://habr.com/ru/companies/deepfoundation/articles/750140/)
+- `https://4000-deepfoundation-dev-f5ldm02wsek.ws-eu108.gitpod.io/` можно таким образом открыть токен в deepcase
