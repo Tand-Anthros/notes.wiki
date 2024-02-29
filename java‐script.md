@@ -1,3 +1,4 @@
+### информация по js
 - `typeof(var)` позволяет получить названия типа объекта
 - `var f = function() {return 123 + 321;}` создание функции
 - функции могут принимать больше аргументов чем принимают
@@ -13,5 +14,6 @@
 - `[1, 2, 3, 4].forEach(function(a){})` интересный способ перебора массива
 - `true ? 123 : 234` короткая запись для if
 
+### ссылки
 - [графы на реакт](https://recharts.org/en-US/examples/VerticalComposedChart)
 - [про типизацию json](https://json-schema.org/understanding-json-schema/reference/string)
