@@ -12,3 +12,6 @@
 - `to:` точка `continue to` перейти к точке исполнения в коде. так же есть стандартные `break`, `continue`
 - `[1, 2, 3, 4].forEach(function(a){})` интересный способ перебора массива
 - `true ? 123 : 234` короткая запись для if
+
+- [графы на реакт](https://recharts.org/en-US/examples/VerticalComposedChart)
+- [про типизацию json](https://json-schema.org/understanding-json-schema/reference/string)
