@@ -7,4 +7,4 @@
 
 ### проекты
 - [заказ по демонстрации продукта](https://deepfoundation-dev-f5ldm02wsek.ws-eu108.gitpod.io/)
-- [вк бот](https://tandanthros-vkbot-bq7z7k8o19o.ws-eu108.gitpod.io/)
+- [вк бот](https://deepfoundation-dev-5f3vwit7trg.ws-eu108.gitpod.io/)
