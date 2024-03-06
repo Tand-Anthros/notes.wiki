@@ -1,3 +1,4 @@
 - [об работе с deep-chain](https://gist.github.com/TimaxLacs/fe2abf0a352182bc88e12784beddef17)
 - [список валидаторов](https://gist.github.com/suenot/0db7b8287b079f04aec9a4f15480cc5a)
 - [команды](https://gist.github.com/suenot/3fdffae9effed27a774725d363695a43#%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D1%8C-%D0%B2%D0%B0%D0%BB%D0%B8%D0%B4%D0%B0%D1%82%D0%BE%D1%80%D0%B0)
+- [посмотреть по теме блокчйна]()
