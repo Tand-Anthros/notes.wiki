@@ -1,3 +1,5 @@
+- создай react-component(а) с использованием: стилей как свойств, хуков React (useRef и useEffect), используя convas api
+
 - [об визуале связей](https://js.cytoscape.org/)
 - [mathjs дока](https://mathjs.org/docs/expressions/algebra.html)
 - [mathjs пакет в deep](https://habr.com/ru/companies/deepfoundation/articles/750140/)
