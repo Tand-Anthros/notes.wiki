@@ -15,7 +15,7 @@
 - `true ? 123 : 234` короткая запись для if
 - `arr.lenght` получить длинну массива
 - `this.r = 5` можно задать переменную для родительского объкта
-- 
+- json.stringdefie или загуглить js к json
 
 ### ссылки
 - [графы на реакт](https://recharts.org/en-US/examples/VerticalComposedChart)
