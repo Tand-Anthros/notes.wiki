@@ -1,5 +1,6 @@
 - [про более быстрый node-js](https://bun.sh/)
 - [устанвить на сервер](https://ohmyz.sh/)
+- [попробовать дистрибутив эллементари](https://elementary.io/)
 
 ### проекты
 - [заказ по демонстрации продукта](https://deepfoundation-dev-f5ldm02wsek.ws-eu108.gitpod.io/)
