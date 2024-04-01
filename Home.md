@@ -1,7 +1,4 @@
-- [vk bot, спросить закрывается ли сианс в gitpod]()
-- [anum теоретик, поговорить с ним]()
-- [спросить про особенный аккаунт на gitpod]()
-- [поработать с вк ботом](https://tandanthros-vkbot-bq7z7k8o19o.ws-eu108.gitpod.io/)
+- [про более быстрый node-js](https://bun.sh/)
 - [устанвить на сервер](https://ohmyz.sh/)
 - [по поводу системы дэшей](https://react-grid-layout.github.io/react-grid-layout/examples/11-no-vertical-compact.html)
 
