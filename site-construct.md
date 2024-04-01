@@ -1,3 +1,5 @@
+[< в начало](../wiki)
+
 наработки:
 - [пример на react](https://styleschool.github.io/contenter/)
 
