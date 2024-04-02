@@ -7,6 +7,6 @@
 
 $$
 G=(V,E)</math> comprising:
-* <math>V</math>, a [[Set (mathematics)|set]] of ''vertices'' (also called ''nodes'' or ''points'');
-* <math>E \subseteq \left\{(x,y) \mid (x, y) \in V^2 \;\textrm{ and }\; x \neq y \right\}</math>, a [[Set (mathematics)|set]] of ''edges'' (also called ''directed edges'', ''directed links'', ''directed lines'', ''arrows'' or ''arcs'') which are [[ordered pair]]s of vertices (that is, an edge is associated with two distinct vertices).
+<math>V</math>, a [[Set (mathematics)|set]] of ''vertices'' (also called ''nodes'' or ''points'');
+<math>E \subseteq \left\{(x,y) \mid (x, y) \in V^2 \;\textrm{ and }\; x \neq y \right\}</math>, a [[Set (mathematics)|set]] of ''edges'' (also called ''directed edges'', ''directed links'', ''directed lines'', ''arrows'' or ''arcs'') which are [[ordered pair]]s of vertices (that is, an edge is associated with two distinct vertices).
 $$
