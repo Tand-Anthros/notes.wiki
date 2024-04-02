@@ -4,3 +4,7 @@
 - [разновидность реликвий](https://www.hoyolab.com/article/19625371)
 - [подсчет урона](https://www.hoyolab.com/article/19708778)
 - [список персонажей](https://honkai-star-rail.fandom.com/ru/wiki/%D0%9F%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B8)
+
+$$
+G = (V, E) \quad \text{где} \quad V \neq \emptyset \quad \text{и} \quad E \subseteq V \times V
+$$
