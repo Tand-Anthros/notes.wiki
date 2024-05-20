@@ -8,3 +8,6 @@
   - [stl-viever](https://www.npmjs.com/package/react-stl-viewer)
 - [конструктор сайтов](../wiki/site-construct)
 - [боты для соц сетей](../wiki/soc-bots)
+
+### фишечки
+- `docker stop $(docker ps -a -q) && docker rm $(docker ps -a -q) && docker rmi $(docker images -q)` полная чистка докер контейнеров, образов
