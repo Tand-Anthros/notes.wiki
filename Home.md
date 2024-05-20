@@ -11,4 +11,4 @@
 
 ### фишечки
 - `docker stop $(docker ps -a -q) && docker rm $(docker ps -a -q) && docker rmi $(docker images -q)` полная чистка докер контейнеров, образов
-- удаление докера [1](https://docs.docker.com/engine/install/ubuntu/#prerequisites), [2](http://www.stateofmind.ru/ubuntu/how-to-remove-docker-from-ubuntu.html)
+- удаление докера [1](https://docs.docker.com/engine/install/ubuntu/#prerequisites), [2](http://www.stateofmind.ru/ubuntu/how-to-remove-docker-from-ubuntu.html), [3](https://qa.yodo.im/t/kak-polnostyu-udalit-docker/1012)
